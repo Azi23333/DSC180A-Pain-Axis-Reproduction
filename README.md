@@ -71,4 +71,4 @@ These are **preliminary experiments**, not yet a complete reproduction of the pa
 
 ## AI assistance
 
-AI tools, including ChatGPT, Codex, and Claude, were used during the reproduction process to brainstorm approaches, clarify methods, suggest code, help debug issues, and help write documentation (this README and the explanations in `02_validation.ipynb`). The team remains responsible for checking the implementation and interpreting the experimental results.
+AI tools, including ChatGPT and Codex, were used during the reproduction process to brainstorm approaches, clarify methods, suggest code, and help debug issues. The team remains responsible for checking the implementation and interpreting the experimental results.
