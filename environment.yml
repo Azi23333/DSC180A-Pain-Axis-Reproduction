@@ -1,0 +1,12 @@
+# Conda environment for this project.
+# Create and activate it from the repository root:
+#   conda env create -f environment.yml
+#   conda activate pain-axis
+name: pain-axis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt

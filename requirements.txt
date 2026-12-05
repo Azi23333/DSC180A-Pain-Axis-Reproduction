@@ -1,0 +1,24 @@
+# Python dependencies for the Pain Axis reproduction notebooks.
+# Python 3.12 (the version notebook 02 was run with). Install with:  pip install -r requirements.txt
+#
+# Exact pins below are the versions printed by notebooks/02_validation.ipynb
+# when its results were produced; the rest are minimum versions.
+
+# Core
+torch==2.14.1
+transformers==5.20.1
+numpy==2.4.2
+pandas==2.3.3
+scikit-learn>=1.6
+matplotlib>=3.9
+tqdm>=4.66
+
+# Only needed for notebooks/03_steering_and_button.ipynb
+# (Qwen2.5-7B-Instruct in 4-bit; requires an NVIDIA GPU with CUDA)
+accelerate>=1.0
+bitsandbytes>=0.45; platform_system == "Linux"
+
+# Running the notebooks
+jupyterlab>=4.0
+ipykernel>=6.29
+ipywidgets>=8.1
